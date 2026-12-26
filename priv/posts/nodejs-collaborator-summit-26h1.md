@@ -135,7 +135,7 @@ The security team is seeing a sharp increase in AI-generated vulnerability repor
 * Work on VEX (Vulnerability Exploitability eXchange) files is nearing completion, helping tools distinguish between real and non-impacting vulnerabilities.
 * There is discussion about moving Medium and Low severity reports to a public workflow, reserving private handling for High and Critical issues.
 
-Source: [Youtube Recording](https://www.youtube.com/watch?v=ZHycC57Iv8o&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=11)
+Source: [Youtube Recording](https://www.youtube.com/watch?v=vXg6tHBILp8&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=11)
 
 ## 12. Observability & node:metrics
 
