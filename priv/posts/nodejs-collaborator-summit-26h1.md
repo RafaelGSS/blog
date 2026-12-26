@@ -41,7 +41,7 @@ An experimental `node:stream/iter` module is being explored to address performan
 
 Thanks to James Snell for hosting this session.
 
-Source: [Youtube Recording](https://www.youtube.com/watch?v=Gl9c1VLGgpw&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=3)
+Source: [Youtube Recording](https://www.youtube.com/watch?v=8qEoP4L_eNE&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=3)
 
 ## 4. Rethinking Collaboratorship: The Code Owners Model
 
@@ -79,7 +79,7 @@ The project is converging on a position where human accountability remains essen
 
 Thanks to Jacob Smith for hosting this session.
 
-Source: [Youtube Recording](https://www.youtube.com/watch?v=ZHycC57Iv8o&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=7)
+Source: [Youtube Recording](https://www.youtube.com/watch?v=bmDXBOfYFHQ&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=7)
 
 ## 7. Userland Migrations
 
@@ -113,7 +113,7 @@ Libuv v2 aims to modernize the codebase after more than a decade of v1.
 
 Thanks to Santiago Gimeno for hosting this session.
 
-Source: [Youtube Recording](https://www.youtube.com/watch?v=ZHycC57Iv8o&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=8)
+Source: [Youtube Recording](https://www.youtube.com/watch?v=DhmV4Fg_OSM&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=8)
 
 ## 10. Native Virtual File System (VFS)
 
@@ -125,7 +125,7 @@ A large PR is under review to introduce a native VFS.
 
 Thanks to Matteo Collina for hosting this session.
 
-Source: [Youtube Recording](https://www.youtube.com/watch?v=ZHycC57Iv8o&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=10)
+Source: [Youtube Recording](https://www.youtube.com/watch?v=EohTlIdqDYA&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=10)
 
 ## 11. Security: Triage Automation and VEX
 
@@ -146,7 +146,7 @@ New observability primitives are being introduced via `node:metrics` and `node:t
 
 Thanks to Stephen Belanger for hosting this session.
 
-Source: [Youtube Recording](https://www.youtube.com/watch?v=ZHycC57Iv8o&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=12)
+Source: [Youtube Recording](https://www.youtube.com/watch?v=nCae20J0g80&list=PLfMzBWSH11xZhA93H_9ulECtLVWtSm6zy&index=12)
 
 ## Extra: OpenJS Security Stewardship Program
 
